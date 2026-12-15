@@ -41,10 +41,10 @@ Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000571>))
 Declaration(Class(<http://www.w3.org/ns/org#Membership>))
 Declaration(Class(<http://www.w3.org/ns/org#Post>))
 Declaration(Class(<http://www.w3.org/ns/org#Site>))
-Declaration(Class(<https://w3id.org/pmd/co/PMD_0040029>))
-Declaration(Class(<https://w3id.org/pmd/co/PMD_0040030>))
-Declaration(Class(<https://w3id.org/pmd/co/PMD_0040129>))
-Declaration(Class(<https://w3id.org/pmd/co/PMD_0040151>))
+Declaration(Class(<https://w3id.org/pmd/log/LOG_5000000>))
+Declaration(Class(<https://w3id.org/pmd/log/LOG_5000001>))
+Declaration(Class(<https://w3id.org/pmd/log/LOG_5000005>))
+Declaration(Class(<https://w3id.org/pmd/log/LOG_5000006>))
 Declaration(Class(<https://w3id.org/pmd/log/LOG_0000000>))
 Declaration(Class(<https://w3id.org/pmd/log/LOG_0000001>))
 Declaration(Class(<https://w3id.org/pmd/log/LOG_0000002>))
@@ -211,12 +211,12 @@ Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002351>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002352>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002353>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002502>))
-Declaration(ObjectProperty(<https://w3id.org/pmd/co/PMD_0040121>))
-Declaration(ObjectProperty(<https://w3id.org/pmd/co/PMD_0040122>))
+Declaration(ObjectProperty(<https://w3id.org/pmd/log/LOG_5000002>))
+Declaration(ObjectProperty(<https://w3id.org/pmd/log/LOG_5000003>))
 Declaration(ObjectProperty(<https://w3id.org/pmd/log/LOG_1900001>))
 Declaration(ObjectProperty(<https://w3id.org/pmd/log/LOG_1900002>))
 Declaration(ObjectProperty(<https://w3id.org/pmd/log/LOG_1900003>))
-Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0040128>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/log/LOG_5000004>))
 Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000114>))
 Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000119>))
 Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000412>))
@@ -239,20 +239,20 @@ Declaration(AnnotationProperty(<https://w3id.org/pmd/co/logistics/PMD_0001032>))
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0002353> "is output of"@en)
 
-# Object Property: <https://w3id.org/pmd/co/PMD_0040121> (specifies role)
+# Object Property: <https://w3id.org/pmd/log/LOG_5000002> (specifies role)
 
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0040121> "specifies role"@en)
-SubObjectPropertyOf(<https://w3id.org/pmd/co/PMD_0040121> <http://purl.obolibrary.org/obo/IAO_0000136>)
-InverseObjectProperties(<https://w3id.org/pmd/co/PMD_0040121> <https://w3id.org/pmd/co/PMD_0040122>)
-ObjectPropertyDomain(<https://w3id.org/pmd/co/PMD_0040121> <http://purl.obolibrary.org/obo/IAO_0000030>)
-ObjectPropertyRange(<https://w3id.org/pmd/co/PMD_0040121> <http://purl.obolibrary.org/obo/BFO_0000023>)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_5000002> "specifies role"@en)
+SubObjectPropertyOf(<https://w3id.org/pmd/log/LOG_5000002> <http://purl.obolibrary.org/obo/IAO_0000136>)
+InverseObjectProperties(<https://w3id.org/pmd/log/LOG_5000002> <https://w3id.org/pmd/log/LOG_5000003>)
+ObjectPropertyDomain(<https://w3id.org/pmd/log/LOG_5000002> <http://purl.obolibrary.org/obo/IAO_0000030>)
+ObjectPropertyRange(<https://w3id.org/pmd/log/LOG_5000002> <http://purl.obolibrary.org/obo/BFO_0000023>)
 
-# Object Property: <https://w3id.org/pmd/co/PMD_0040122> (role specified by)
+# Object Property: <https://w3id.org/pmd/log/LOG_5000003> (role specified by)
 
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0040122> "role specified by"@en)
-SubObjectPropertyOf(<https://w3id.org/pmd/co/PMD_0040122> <https://w3id.org/pmd/co/PMD_0000004>)
-ObjectPropertyDomain(<https://w3id.org/pmd/co/PMD_0040122> <http://purl.obolibrary.org/obo/BFO_0000023>)
-ObjectPropertyRange(<https://w3id.org/pmd/co/PMD_0040122> <http://purl.obolibrary.org/obo/IAO_0000030>)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_5000003> "role specified by"@en)
+SubObjectPropertyOf(<https://w3id.org/pmd/log/LOG_5000003> <https://w3id.org/pmd/co/PMD_0000004>)
+ObjectPropertyDomain(<https://w3id.org/pmd/log/LOG_5000003> <http://purl.obolibrary.org/obo/BFO_0000023>)
+ObjectPropertyRange(<https://w3id.org/pmd/log/LOG_5000003> <http://purl.obolibrary.org/obo/IAO_0000030>)
 
 # Object Property: <https://w3id.org/pmd/log/LOG_1900001> (acts on behalf of)
 
@@ -339,33 +339,33 @@ EquivalentClasses(<https://w3id.org/pmd/co/PMD_0000524> <https://w3id.org/pmd/lo
 
 EquivalentClasses(<https://w3id.org/pmd/co/PMD_0020138> <https://w3id.org/pmd/log/LOG_1000037>)
 
-# Class: <https://w3id.org/pmd/co/PMD_0040029> (geospatial site)
+# Class: <https://w3id.org/pmd/log/LOG_5000000> (geospatial site)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/co/PMD_0040029> <https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/GeospatialSite>)
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0040029> "geospatial site"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/co/PMD_0040029> "site at or near the surface of the earth"@en-us)
-SubClassOf(<https://w3id.org/pmd/co/PMD_0040029> <http://purl.obolibrary.org/obo/BFO_0000029>)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_5000000> <https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/GeospatialSite>)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_5000000> "geospatial site"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_5000000> "site at or near the surface of the earth"@en-us)
+SubClassOf(<https://w3id.org/pmd/log/LOG_5000000> <http://purl.obolibrary.org/obo/BFO_0000029>)
 
-# Class: <https://w3id.org/pmd/co/PMD_0040030> (geospatial location)
+# Class: <https://w3id.org/pmd/log/LOG_5000001> (geospatial location)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/co/PMD_0040030> <https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/GeospatialLocation>)
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0040030> "geospatial location"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/co/PMD_0040030> "geospatial site that is the location of some material entity at some time or the site of some process"@en-us)
-EquivalentClasses(<https://w3id.org/pmd/co/PMD_0040030> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0040029> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000196> <https://w3id.org/pmd/log/LOG_1000085>)))
-SubClassOf(<https://w3id.org/pmd/co/PMD_0040030> <https://w3id.org/pmd/co/PMD_0040029>)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_5000001> <https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/GeospatialLocation>)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_5000001> "geospatial location"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_5000001> "geospatial site that is the location of some material entity at some time or the site of some process"@en-us)
+EquivalentClasses(<https://w3id.org/pmd/log/LOG_5000001> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_5000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000196> <https://w3id.org/pmd/log/LOG_1000085>)))
+SubClassOf(<https://w3id.org/pmd/log/LOG_5000001> <https://w3id.org/pmd/log/LOG_5000000>)
 
-# Class: <https://w3id.org/pmd/co/PMD_0040129> (supply chain objective specification)
+# Class: <https://w3id.org/pmd/log/LOG_5000005> (supply chain objective specification)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/co/PMD_0040129> "https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/SupplyChainObjectiveSpecification")
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0040129> "supply chain objective specification"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/co/PMD_0040129> "objective specification that prescribes what the outcome of a supply chain process should be")
-SubClassOf(<https://w3id.org/pmd/co/PMD_0040129> <http://purl.obolibrary.org/obo/IAO_0000005>)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_5000005> "https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/SupplyChainObjectiveSpecification")
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_5000005> "supply chain objective specification"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_5000005> "objective specification that prescribes what the outcome of a supply chain process should be")
+SubClassOf(<https://w3id.org/pmd/log/LOG_5000005> <http://purl.obolibrary.org/obo/IAO_0000005>)
 
-# Class: <https://w3id.org/pmd/co/PMD_0040151> (storage function)
+# Class: <https://w3id.org/pmd/log/LOG_5000006> (storage function)
 
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0040151> "storage function"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/co/PMD_0040151> "function of an material entity to store other material entities")
-SubClassOf(<https://w3id.org/pmd/co/PMD_0040151> <http://purl.obolibrary.org/obo/BFO_0000034>)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_5000006> "storage function"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_5000006> "function of an material entity to store other material entities")
+SubClassOf(<https://w3id.org/pmd/log/LOG_5000006> <http://purl.obolibrary.org/obo/BFO_0000034>)
 
 # Class: <https://w3id.org/pmd/log/LOG_0000000> (industrial inventory)
 
@@ -488,7 +488,7 @@ SubClassOf(<https://w3id.org/pmd/log/LOG_1000008> <http://purl.obolibrary.org/ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_1000009> <https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/GlobalLocationNumber>)
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000009> "global location number"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000009> "identifer that uniquely identifies a business organization or a geospatial location and complies with GS1 GLN coding scheme"@en-us)
-EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000009> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000008> ObjectUnionOf(<https://w3id.org/pmd/co/PMD_0040030> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000219> <https://w3id.org/pmd/log/LOG_1000050>)) ObjectHasValue(<https://w3id.org/pmd/co/PMD_0000004> <https://w3id.org/pmd/co/PMD_0040128>)))
+EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000009> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000008> ObjectUnionOf(<https://w3id.org/pmd/log/LOG_5000001> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000219> <https://w3id.org/pmd/log/LOG_1000050>)) ObjectHasValue(<https://w3id.org/pmd/co/PMD_0000004> <https://w3id.org/pmd/log/LOG_5000004>)))
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000009> <https://w3id.org/pmd/log/LOG_1000008>)
 
 # Class: <https://w3id.org/pmd/log/LOG_1000010> (location identification scheme)
@@ -994,7 +994,7 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.o
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000075> "ship from location role"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000075> "location role held by a geospatial site when it is the location at which some dispatch process occures"@en-us)
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000075> <https://w3id.org/pmd/log/LOG_1000085>)
-SubClassOf(<https://w3id.org/pmd/log/LOG_1000075> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0040029> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000183> <https://w3id.org/pmd/log/LOG_1000126>))))
+SubClassOf(<https://w3id.org/pmd/log/LOG_1000075> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_5000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000183> <https://w3id.org/pmd/log/LOG_1000126>))))
 
 # Class: <https://w3id.org/pmd/log/LOG_1000076> (ship to location role)
 
@@ -1002,14 +1002,14 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.o
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000076> "ship to location role"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000076> "location role held by a geospatial site when it is the location at which some receiving process occures"@en-us)
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000076> <https://w3id.org/pmd/log/LOG_1000085>)
-SubClassOf(<https://w3id.org/pmd/log/LOG_1000076> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0040029> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000183> <https://w3id.org/pmd/log/LOG_1000124>))))
+SubClassOf(<https://w3id.org/pmd/log/LOG_1000076> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_5000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000183> <https://w3id.org/pmd/log/LOG_1000124>))))
 
 # Class: <https://w3id.org/pmd/log/LOG_1000077> (supply chain node role)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_1000077> "https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/SupplyChainNodeRole")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000077> "supply chain node role"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000077> "location role held by a geospatial site when it is the site some supply chain process")
-EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000077> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000085> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0040029> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000183> <https://w3id.org/pmd/log/LOG_10001247>)))))
+EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000077> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000085> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_5000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000183> <https://w3id.org/pmd/log/LOG_10001247>)))))
 
 # Class: <https://w3id.org/pmd/log/LOG_1000078> (material product role)
 
@@ -1072,7 +1072,7 @@ SubClassOf(<https://w3id.org/pmd/log/LOG_1000084> <http://purl.obolibrary.org/ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_1000085> <https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/LocationRole>)
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000085> "location role"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000085> "role held by a geospatial site when it is the location of some material entity at some time or the site of some process"@en-us)
-EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000085> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000023> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0040029> ObjectUnionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000183> <http://purl.obolibrary.org/obo/BFO_0000015>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0001015> <http://purl.obolibrary.org/obo/BFO_0000040>))))))
+EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000085> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000023> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_5000000> ObjectUnionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000183> <http://purl.obolibrary.org/obo/BFO_0000015>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0001015> <http://purl.obolibrary.org/obo/BFO_0000040>))))))
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000085> <http://purl.obolibrary.org/obo/BFO_0000023>)
 
 # Class: <https://w3id.org/pmd/log/LOG_1000088> (ship from location)
@@ -1080,24 +1080,24 @@ SubClassOf(<https://w3id.org/pmd/log/LOG_1000085> <http://purl.obolibrary.org/ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_1000088> "https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/ShipFromLocation")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000088> "ship from location"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000088> "geospatial location at which some dispatch process occurs")
-EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000088> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0040029> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000196> <https://w3id.org/pmd/log/LOG_1000075>)))
-SubClassOf(<https://w3id.org/pmd/log/LOG_1000088> <https://w3id.org/pmd/co/PMD_0040029>)
+EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000088> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_5000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000196> <https://w3id.org/pmd/log/LOG_1000075>)))
+SubClassOf(<https://w3id.org/pmd/log/LOG_1000088> <https://w3id.org/pmd/log/LOG_5000000>)
 
 # Class: <https://w3id.org/pmd/log/LOG_1000089> (ship to location)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_1000089> "https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/ShipToLocation")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000089> "ship to location"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000089> "geospatial location in which some receiving process occurs")
-EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000089> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0040029> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000196> <https://w3id.org/pmd/log/LOG_1000076>)))
-SubClassOf(<https://w3id.org/pmd/log/LOG_1000089> <https://w3id.org/pmd/co/PMD_0040029>)
+EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000089> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_5000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000196> <https://w3id.org/pmd/log/LOG_1000076>)))
+SubClassOf(<https://w3id.org/pmd/log/LOG_1000089> <https://w3id.org/pmd/log/LOG_5000000>)
 
 # Class: <https://w3id.org/pmd/log/LOG_1000090> (supply chain node)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_1000090> "https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/SupplyChainNode")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000090> "supply chain node"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000090> "geospatial location that is the site of some supply chain process")
-EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000090> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0040029> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000196> <https://w3id.org/pmd/log/LOG_1000077>)))
-SubClassOf(<https://w3id.org/pmd/log/LOG_1000090> <https://w3id.org/pmd/co/PMD_0040029>)
+EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000090> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_5000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000196> <https://w3id.org/pmd/log/LOG_1000077>)))
+SubClassOf(<https://w3id.org/pmd/log/LOG_1000090> <https://w3id.org/pmd/log/LOG_5000000>)
 
 # Class: <https://w3id.org/pmd/log/LOG_1000091> (business function)
 
@@ -1435,7 +1435,7 @@ SubClassOf(<https://w3id.org/pmd/log/LOG_1000145> <https://w3id.org/pmd/log/LOG_
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000146> "physical premises"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000146> "object aggregate that has a location at some geospatial site and serves as a physical place of operation for an organization"@en)
-EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000146> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000027> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000082> <https://w3id.org/pmd/co/PMD_0040029>)))
+EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000146> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000027> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000082> <https://w3id.org/pmd/log/LOG_5000000>)))
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000146> <http://purl.obolibrary.org/obo/BFO_0000027>)
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000146> <http://www.w3.org/ns/org#Site>)
 
@@ -1444,25 +1444,25 @@ SubClassOf(<https://w3id.org/pmd/log/LOG_1000146> <http://www.w3.org/ns/org#Site
 #   Named Individuals
 ############################
 
-# Individual: <https://w3id.org/pmd/co/PMD_0040128> (GS1 GLN Specifications)
+# Individual: <https://w3id.org/pmd/log/LOG_5000004> (GS1 GLN Specifications)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/co/PMD_0040128> "https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/GLNScheme")
-AnnotationAssertion(rdfs:comment <https://w3id.org/pmd/co/PMD_0040128> "https://www.gs1.org/standards/id-keys/gln")
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0040128> "GS1 GLN Specifications"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/co/PMD_0040128> "identification scheme that specifies constraints on the structure of a GLN (global location number)")
-ClassAssertion(<https://w3id.org/pmd/log/LOG_1000010> <https://w3id.org/pmd/co/PMD_0040128>)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_5000004> "https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/GLNScheme")
+AnnotationAssertion(rdfs:comment <https://w3id.org/pmd/log/LOG_5000004> "https://www.gs1.org/standards/id-keys/gln")
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_5000004> "GS1 GLN Specifications"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_5000004> "identification scheme that specifies constraints on the structure of a GLN (global location number)")
+ClassAssertion(<https://w3id.org/pmd/log/LOG_1000010> <https://w3id.org/pmd/log/LOG_5000004>)
 
 
-SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/IAO_0000005> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> ObjectUnionOf(<http://purl.obolibrary.org/obo/BFO_0000017> <https://w3id.org/pmd/co/PMD_0000008> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000002> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/BFO_0000015>)))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000059> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000260> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> <https://w3id.org/pmd/log/LOG_10001247>)))) <https://w3id.org/pmd/co/PMD_0040129>)
+SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/IAO_0000005> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> ObjectUnionOf(<http://purl.obolibrary.org/obo/BFO_0000017> <https://w3id.org/pmd/co/PMD_0000008> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000002> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/BFO_0000015>)))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000059> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000260> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> <https://w3id.org/pmd/log/LOG_10001247>)))) <https://w3id.org/pmd/log/LOG_5000005>)
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/IAO_0000104> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000059> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000260> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> <https://w3id.org/pmd/log/LOG_1000112>)))) <https://w3id.org/pmd/log/LOG_1000093>)
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/IAO_0000104> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000059> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000260> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> <https://w3id.org/pmd/log/LOG_1000121>)))) <https://w3id.org/pmd/log/LOG_1000095>)
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/IAO_0000104> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000059> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000260> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> <https://w3id.org/pmd/log/LOG_10001247>)))) <https://w3id.org/pmd/log/LOG_1000097>)
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/IAO_0000104> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000059> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000260> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> <https://w3id.org/pmd/log/LOG_1000129>)))) <https://w3id.org/pmd/log/LOG_1000098>)
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/IAO_0020000> ObjectUnionOf(<https://w3id.org/pmd/log/LOG_1000102> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000219> <https://w3id.org/pmd/log/LOG_1000028>))) <https://w3id.org/pmd/log/LOG_1000007>)
-SubClassOf(ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> <https://w3id.org/pmd/log/LOG_1000111>) ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0040121> <https://w3id.org/pmd/log/LOG_1000055>) ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0040121> <https://w3id.org/pmd/log/LOG_1000063>)) <https://w3id.org/pmd/log/LOG_1000004>)
-SubClassOf(ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> <https://w3id.org/pmd/log/LOG_1000112>) ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0040121> <https://w3id.org/pmd/log/LOG_1000058>) ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0040121> <https://w3id.org/pmd/log/LOG_1000064>)) <https://w3id.org/pmd/log/LOG_1000001>)
+SubClassOf(ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> <https://w3id.org/pmd/log/LOG_1000111>) ObjectSomeValuesFrom(<https://w3id.org/pmd/log/LOG_5000002> <https://w3id.org/pmd/log/LOG_1000055>) ObjectSomeValuesFrom(<https://w3id.org/pmd/log/LOG_5000002> <https://w3id.org/pmd/log/LOG_1000063>)) <https://w3id.org/pmd/log/LOG_1000004>)
+SubClassOf(ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> <https://w3id.org/pmd/log/LOG_1000112>) ObjectSomeValuesFrom(<https://w3id.org/pmd/log/LOG_5000002> <https://w3id.org/pmd/log/LOG_1000058>) ObjectSomeValuesFrom(<https://w3id.org/pmd/log/LOG_5000002> <https://w3id.org/pmd/log/LOG_1000064>)) <https://w3id.org/pmd/log/LOG_1000001>)
 SubClassOf(ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000001> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> <https://w3id.org/pmd/log/LOG_0000002>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000059> <https://w3id.org/pmd/log/LOG_1000057>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000059> <https://w3id.org/pmd/log/LOG_1000070>)) <https://w3id.org/pmd/log/LOG_1000002>)
-SubClassOf(ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000001> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> <https://w3id.org/pmd/log/LOG_1000117>) ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0040121> <https://w3id.org/pmd/log/LOG_1000057>) ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0040121> <https://w3id.org/pmd/log/LOG_1000070>)) <https://w3id.org/pmd/log/LOG_1000002>)
+SubClassOf(ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000001> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> <https://w3id.org/pmd/log/LOG_1000117>) ObjectSomeValuesFrom(<https://w3id.org/pmd/log/LOG_5000002> <https://w3id.org/pmd/log/LOG_1000057>) ObjectSomeValuesFrom(<https://w3id.org/pmd/log/LOG_5000002> <https://w3id.org/pmd/log/LOG_1000070>)) <https://w3id.org/pmd/log/LOG_1000002>)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <http://purl.obolibrary.org/obo/BFO_0000003> <https://spec.industrialontologies.org/ontology/core/Core/Event>)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/co/PMD_0000879> <https://spec.industrialontologies.org/ontology/core/Core/Organisation>)
 )

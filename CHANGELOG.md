@@ -3,6 +3,24 @@
 All notable changes to this project will be documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+Seven entities defined by LOG now have IRIs in the LOG namespace. This is an identifier-breaking change. Update references in downstream ontologies, RDF data, SHACL shapes, and SPARQL queries using the mapping below.
+
+| Entity | Previous IRI | New IRI |
+| --- | --- | --- |
+| geospatial site | `https://w3id.org/pmd/co/PMD_0040029` | `https://w3id.org/pmd/log/LOG_5000000` |
+| geospatial location | `https://w3id.org/pmd/co/PMD_0040030` | `https://w3id.org/pmd/log/LOG_5000001` |
+| specifies role | `https://w3id.org/pmd/co/PMD_0040121` | `https://w3id.org/pmd/log/LOG_5000002` |
+| role specified by | `https://w3id.org/pmd/co/PMD_0040122` | `https://w3id.org/pmd/log/LOG_5000003` |
+| GS1 GLN Specifications | `https://w3id.org/pmd/co/PMD_0040128` | `https://w3id.org/pmd/log/LOG_5000004` |
+| supply chain objective specification | `https://w3id.org/pmd/co/PMD_0040129` | `https://w3id.org/pmd/log/LOG_5000005` |
+| storage function | `https://w3id.org/pmd/co/PMD_0040151` | `https://w3id.org/pmd/log/LOG_5000006` |
+
+The declarations, annotations, and logical axioms are preserved under this mapping. The GS1 GLN Specifications individual remains an instance of `LOG_1000010` (location identification scheme) and the value in the GLN restriction on `LOG_1000009`.
+
 ## [1.0.0] - 2026-04-17
 
 ### First release

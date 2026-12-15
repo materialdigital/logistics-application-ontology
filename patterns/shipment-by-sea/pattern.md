@@ -27,4 +27,4 @@ Model a material product shipment from a supplier to a producer via sea transpor
 - `BFO:0000066` (occurs in) — process occurs in location
 
 ## Notes
-The ship-from and ship-to locations are `PMD:PMD_0040029` (geospatial site, BFO:0000029) bearing location roles. The bill of lading is about (`IAO:0000136`) the shipment.
+The ship-from and ship-to locations are `LOG:LOG_5000000` (geospatial site, BFO:0000029) bearing location roles. The bill of lading is about (`IAO:0000136`) the shipment.

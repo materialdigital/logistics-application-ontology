@@ -5,7 +5,6 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix log: <https://w3id.org/pmd/log/> .
-@prefix pmd: <https://w3id.org/pmd/co/> .
 @prefix org: <http://www.w3.org/ns/org#> .
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
@@ -17,7 +16,7 @@
 
 # --- Geospatial site ---
 
-ex:hamburg_warehouse_site a pmd:PMD_0040029 ;
+ex:hamburg_warehouse_site a log:LOG_5000000 ;
     rdfs:label "Geospatial site — DB Schenker Steel Logistics Centre, Hamburg"@en ;
     geo:lat "53.5135"^^xsd:decimal ;
     geo:long "9.9256"^^xsd:decimal .

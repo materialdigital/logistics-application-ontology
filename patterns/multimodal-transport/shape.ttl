@@ -5,7 +5,6 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix log: <https://w3id.org/pmd/log/> .
-@prefix pmd: <https://w3id.org/pmd/co/> .
 @prefix shape: <https://w3id.org/pmd/log/shapes/multimodal-transport/> .
 @prefix : <https://w3id.org/pmd/log/shapes/multimodal-transport/> .
 @base <https://w3id.org/pmd/log/shapes/multimodal-transport/> .
@@ -22,7 +21,7 @@ shape:TransportProcess rdf:type sh:NodeShape ;
     sh:property [
         sh:path obo:BFO_0000066 ;
         sh:qualifiedMinCount 2 ;
-        sh:qualifiedValueShape [ sh:class pmd:PMD_0040029 ] ;  # two geospatial sites
+        sh:qualifiedValueShape [ sh:class log:LOG_5000000 ] ;  # two geospatial sites
     ] ;
     sh:closed false ;
     sh:ignoredProperties ( rdf:type owl:topObjectProperty ) .

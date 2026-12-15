@@ -5,7 +5,6 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix log: <https://w3id.org/pmd/log/> .
-@prefix pmd: <https://w3id.org/pmd/co/> .
 @prefix shape: <https://w3id.org/pmd/log/shapes/shipment-by-sea/> .
 @prefix : <https://w3id.org/pmd/log/shapes/shipment-by-sea/> .
 @base <https://w3id.org/pmd/log/shapes/shipment-by-sea/> .
@@ -24,7 +23,7 @@ shape:TransportProcess rdf:type sh:NodeShape ;
     sh:property [
         sh:path obo:BFO_0000066 ;
         sh:qualifiedMinCount 2 ;
-        sh:qualifiedValueShape [ sh:class pmd:PMD_0040029 ] ;
+        sh:qualifiedValueShape [ sh:class log:LOG_5000000 ] ;
     ] ;
     # at least one material product as input
     sh:property [
