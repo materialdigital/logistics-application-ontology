@@ -1011,10 +1011,12 @@ AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000077> "supply ch
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000077> "location role held by a geospatial site when it is the site some supply chain process")
 EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000077> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000085> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0040029> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000183> <https://w3id.org/pmd/log/LOG_10001247>)))))
 
-# Class: <https://w3id.org/pmd/log/LOG_1000078> (material product role)
+# Class: <https://w3id.org/pmd/log/LOG_1000078> (supply-chain material product role)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_1000078> <https://spec.industrialontologies.org/ontology/core/Core/MaterialProductRole>)
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000078> "material product role"@en)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000078> "supply-chain material product role"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/pmd/log/LOG_1000078> "material product role"@en)
+AnnotationAssertion(rdfs:comment <https://w3id.org/pmd/log/LOG_1000078> "Use this role for material entities in buying, offering-for-sale, or supplying processes. A natural resource offered for sale illustrates this commercial scope. A material entity can also play a useful-output role when it is produced in a process."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000078> "role held by a material entity that is intended to be sold, or has been bought, or has been supplied"@en-us)
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000078> <http://purl.obolibrary.org/obo/BFO_0000023>)
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000078> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000040> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000056> ObjectUnionOf(<https://w3id.org/pmd/log/LOG_1000111> <https://w3id.org/pmd/log/LOG_1000125> <https://w3id.org/pmd/log/LOG_1000128>)))))
