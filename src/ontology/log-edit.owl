@@ -230,6 +230,7 @@ Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#closeMatch>)
 Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#definition>))
 Declaration(AnnotationProperty(<https://w3id.org/pmd/co/logistics/PMD_0000060>))
 Declaration(AnnotationProperty(<https://w3id.org/pmd/co/logistics/PMD_0001032>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
 
 ############################
 #   Object Properties
@@ -653,6 +654,8 @@ SubClassOf(<https://w3id.org/pmd/log/LOG_1000028> <http://purl.obolibrary.org/ob
 # Class: <https://w3id.org/pmd/log/LOG_1000029> (material product)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_1000029> <https://spec.industrialontologies.org/ontology/core/Core/MaterialProduct>)
+AnnotationAssertion(rdfs:seeAlso <https://w3id.org/pmd/log/LOG_1000029> <https://spec.industrialontologies.org/ontology/construct/MaterialProduct>)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/pmd/log/LOG_1000029> "In LOG, a material product is a material entity bearing the LOG supply-chain material product role."@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000029> "material product"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000029> "material entity which has the material product role"@en-us)
 EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000029> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000040> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000196> <https://w3id.org/pmd/log/LOG_1000078>)))
@@ -1011,10 +1014,13 @@ AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000077> "supply ch
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000077> "location role held by a geospatial site when it is the site some supply chain process")
 EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000077> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000085> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0040029> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000183> <https://w3id.org/pmd/log/LOG_10001247>)))))
 
-# Class: <https://w3id.org/pmd/log/LOG_1000078> (material product role)
+# Class: <https://w3id.org/pmd/log/LOG_1000078> (supply-chain material product role)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_1000078> <https://spec.industrialontologies.org/ontology/core/Core/MaterialProductRole>)
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000078> "material product role"@en)
+AnnotationAssertion(rdfs:seeAlso <https://w3id.org/pmd/log/LOG_1000078> <https://spec.industrialontologies.org/ontology/construct/MaterialProductRole>)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000078> "supply-chain material product role"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/pmd/log/LOG_1000078> "material product role"@en)
+AnnotationAssertion(rdfs:comment <https://w3id.org/pmd/log/LOG_1000078> "The definition covers intended sale, purchase or supply. The OWL restriction requires a material entity bearing the role to participate in a buying, offering-for-sale or supplying process. Private intention alone does not establish process participation. Participation alone does not establish that the material entity bears this role."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000078> "role held by a material entity that is intended to be sold, or has been bought, or has been supplied"@en-us)
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000078> <http://purl.obolibrary.org/obo/BFO_0000023>)
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000078> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000197> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000040> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000056> ObjectUnionOf(<https://w3id.org/pmd/log/LOG_1000111> <https://w3id.org/pmd/log/LOG_1000125> <https://w3id.org/pmd/log/LOG_1000128>)))))
