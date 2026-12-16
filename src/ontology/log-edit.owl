@@ -336,9 +336,6 @@ SubClassOf(<http://www.w3.org/ns/org#Post> <http://purl.obolibrary.org/obo/BFO_0
 
 EquivalentClasses(<https://w3id.org/pmd/co/PMD_0000524> <https://w3id.org/pmd/log/LOG_1000132>)
 
-# Class: <https://w3id.org/pmd/co/PMD_0020138> (lot)
-
-EquivalentClasses(<https://w3id.org/pmd/co/PMD_0020138> <https://w3id.org/pmd/log/LOG_1000037>)
 
 # Class: <https://w3id.org/pmd/co/PMD_0040029> (geospatial site)
 
@@ -716,7 +713,7 @@ SubClassOf(<https://w3id.org/pmd/log/LOG_1000036> <http://purl.obolibrary.org/ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_1000037> "https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/Lot")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000037> "traceable production lot"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/pmd/log/LOG_1000037> "lot"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/pmd/log/LOG_1000037> "LOG tracks a production lot through its lot role and lot number. For example, housings made on one diecasting machine during a shift can be tracked as a lot. A shift may cover several production process occurrences. Review the existing equivalence to PMDco lot against that distinction before relying on it for cross-ontology classification."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/pmd/log/LOG_1000037> "LOG tracks production groupings through a lot role and lot number. Material from independent manufacturing runs can share a documented production history, machine, shift or specification. Those criteria do not establish that all members are outputs of the same process occurrence, which is the criterion in PMDco's lot definition."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000037> "quantity of material entities produced together and sharing the same production history and specifications")
 EquivalentClasses(<https://w3id.org/pmd/log/LOG_1000037> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000027> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000196> <https://w3id.org/pmd/log/LOG_1000080>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000235> <https://w3id.org/pmd/log/LOG_1000005>)))
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000037> <http://purl.obolibrary.org/obo/BFO_0000027>)
