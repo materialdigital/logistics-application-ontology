@@ -3,6 +3,30 @@
 All notable changes to this project will be documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+Seven entities defined by LOG now have IRIs in the LOG namespace. This is an identifier-breaking change. Update references in downstream ontologies, RDF data, SHACL shapes, and SPARQL queries using the mapping below.
+
+| Entity | Previous IRI | New IRI |
+| --- | --- | --- |
+| geospatial site | `https://w3id.org/pmd/co/PMD_0040029` | `https://w3id.org/pmd/log/LOG_5000000` |
+| geospatial location | `https://w3id.org/pmd/co/PMD_0040030` | `https://w3id.org/pmd/log/LOG_5000001` |
+| specifies role | `https://w3id.org/pmd/co/PMD_0040121` | `https://w3id.org/pmd/log/LOG_5000002` |
+| role specified by | `https://w3id.org/pmd/co/PMD_0040122` | `https://w3id.org/pmd/log/LOG_5000003` |
+| GS1 GLN Specifications | `https://w3id.org/pmd/co/PMD_0040128` | `https://w3id.org/pmd/log/LOG_5000004` |
+| supply chain objective specification | `https://w3id.org/pmd/co/PMD_0040129` | `https://w3id.org/pmd/log/LOG_5000005` |
+| storage function | `https://w3id.org/pmd/co/PMD_0040151` | `https://w3id.org/pmd/log/LOG_5000006` |
+
+The declarations, annotations, and logical axioms are preserved under this mapping. The GS1 GLN Specifications individual remains an instance of `LOG_1000010` (location identification scheme) and the value in the GLN restriction on `LOG_1000009`.
+
+Use the [CSV mapping](migrations/pmdco-to-log.csv) to migrate data and schemas that use these IRIs as legacy LOG terms. Check the provenance of each match before applying the mapping to a mixed dataset. Match exact IRIs, including when written as prefixed names in Turtle or SPARQL. Apply the mapping to RDF and ontology references, SHACL shapes, SPARQL queries, and any application configuration that uses the old IRIs. Validate the migrated data with the updated shapes and check for remaining legacy LOG references. Rebuild derived indexes or materialized graphs from the migrated inputs.
+
+Regenerate the ontology distributions from the updated editable source using the normal LOG build before release or downstream adoption. Use the regenerated distribution together with the migrated data.
+
+Future IOF reuse could be evaluated for the [geospatial site class](https://spec.industrialontologies.org/portal/release/202603/supplychain/GeospatialSite.html) and the [GS1 GLN Specifications individual](https://github.com/iofoundry/ontology/blob/Release_202603/supplychain/SupplyChain.rdf). The relevant questions are the fit with LOG's axioms and the effect of introducing an IOF dependency.
+
 ## [1.0.0] - 2026-04-17
 
 ### First release

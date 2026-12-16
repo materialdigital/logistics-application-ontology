@@ -28,7 +28,7 @@ LOG covers the following domains:
 
 - **Organizations and roles** — business organizations, suppliers, manufacturers, carriers, freight forwarders and their BFO-aligned roles; integrated with [W3C ORG vocabulary](https://www.w3.org/TR/vocab-org/) for membership, posts, and sites
 - **Persons** — modeled via [FOAF](http://xmlns.com/foaf/0.1/) (`foaf:Person`), linked to organizations through `org:Membership` and `org:Post`
-- **Physical premises and locations** — `LOG:LOG_1000146` (physical premises, BFO object aggregate) aligned to `org:Site`; geospatial sites (`PMD:PMD_0040029`, BFO:0000029) for spatial modeling; ship-from/ship-to locations with WGS84 coordinates
+- **Physical premises and locations** — `LOG:LOG_1000146` (physical premises, BFO object aggregate) aligned to `org:Site`; geospatial sites (`LOG:LOG_5000000`, BFO:0000029) for spatial modeling; ship-from/ship-to locations with WGS84 coordinates
 - **Shipments and cargo** — shipment, load, cargo, lot, traceable resource unit, bill of lading, purchase order
 - **Transport** — transport process, seaway, airway, shipping route, multimodal chains via supply chain nodes
 - **Facilities** — facility, storage facility, distribution center, warehouse; subclassing `LOG:LOG_1000146 → org:Site`
@@ -55,7 +55,7 @@ LOG covers the following domains:
 |-----|-------|---------------|
 | `LOG:LOG_1000047` | business organization | `BFO:0000027`, `org:FormalOrganization` |
 | `LOG:LOG_1000050` | organization | `BFO:0000027`, `org:FormalOrganization` |
-| `LOG:LOG_1000146` | physical premises | `BFO:0000027 ∩ ∃BFO:0000082.PMD_0040029`, `org:Site` |
+| `LOG:LOG_1000146` | physical premises | `BFO:0000027 ∩ ∃BFO:0000082.LOG:LOG_5000000`, `org:Site` |
 | `LOG:LOG_1000032` | facility | `LOG_1000146` |
 | `LOG:LOG_1000034` | storage facility | `LOG_1000032` |
 | `LOG:LOG_1000051` | shipment | `BFO:0000027` |
@@ -64,9 +64,9 @@ LOG covers the following domains:
 | `LOG:LOG_1000129` | warehousing process | `LOG_1000146` context |
 | `LOG:LOG_1000001` | commercial service agreement | `IAO:0000030` (information content entity) |
 | `LOG:LOG_1000002` | bill of lading | `IAO:0000030` |
-| `LOG:LOG_1000088` | ship from location | `PMD:PMD_0040029` |
-| `LOG:LOG_1000089` | ship to location | `PMD:PMD_0040029` |
-| `LOG:LOG_1000090` | supply chain node | `PMD:PMD_0040029` |
+| `LOG:LOG_1000088` | ship from location | `LOG:LOG_5000000` |
+| `LOG:LOG_1000089` | ship to location | `LOG:LOG_5000000` |
+| `LOG:LOG_1000090` | supply chain node | `LOG:LOG_5000000` |
 
 ---
 
