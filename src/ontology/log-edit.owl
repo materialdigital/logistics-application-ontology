@@ -1355,10 +1355,12 @@ SubClassOf(<https://w3id.org/pmd/log/LOG_1000130> <http://purl.obolibrary.org/ob
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000130> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000057> ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000011> ObjectSomeValuesFrom(<https://w3id.org/pmd/log/LOG_1900001> <https://w3id.org/pmd/log/LOG_1000047>))))
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000130> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002233> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000260> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000059> <http://purl.obolibrary.org/obo/IAO_0000104>))))
 
-# Class: <https://w3id.org/pmd/log/LOG_1000131> (manufacturing process)
+# Class: <https://w3id.org/pmd/log/LOG_1000131> (manufacturing process (LOG))
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000412> <https://w3id.org/pmd/log/LOG_1000131> <https://spec.industrialontologies.org/ontology/core/Core/ManufacturingProcess>)
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000131> "manufacturing process"@en)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/log/LOG_1000131> "manufacturing process (LOG)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/pmd/log/LOG_1000131> "manufacturing process"@en)
+AnnotationAssertion(rdfs:comment <https://w3id.org/pmd/log/LOG_1000131> "LOG describes manufacturing through agent participation, an input that concretizes a plan specification, and material inputs and outputs. PMDco axiomatizes manufacturing through complete execution and specified inputs and outputs that are objects or object aggregates."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/pmd/log/LOG_1000131> "planned process that consists of a structured set of operations through which input material is transformed or modified"@en-us)
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000131> <http://purl.obolibrary.org/obo/BFO_0000015>)
 SubClassOf(<https://w3id.org/pmd/log/LOG_1000131> ObjectIntersectionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000057> <https://w3id.org/pmd/log/LOG_1000011>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002233> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000260> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000059> <http://purl.obolibrary.org/obo/IAO_0000104>)))))
